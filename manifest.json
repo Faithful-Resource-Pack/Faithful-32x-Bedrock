@@ -5,7 +5,7 @@
     "min_engine_version": [1, 26, 60],
     "version": [1, 0, 0],
     "name": "Faithful 32x",
-    "uuid": "40026913-1303-454d-90c9-2ac3ee9a737d"
+    "uuid": "78ad963d-d8f7-4ff6-838c-f98145cb4376"
   },
   "metadata": {
       "authors": [ "Vattic & Faithful Team" ],
@@ -16,7 +16,7 @@
     {
       "description": "The go-to 32x texture pack for Minecraft. Now for Bedrock Edition.",
       "type": "resources",
-      "uuid": "9b6c23d5-badf-43db-a0de-8608bed10fea",
+      "uuid": "1108ce0b-b0d5-450d-b24a-2301676bd569",
       "version": [0, 0, 1]
     }
   ],
